@@ -1,0 +1,22 @@
+{
+  "name": "esmeralda",
+  "displayName": "Esmeralda",
+  "description": "Esmeralda",
+  "version": "0.0.1",
+  "publisher": "AlbertoVelandia",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Esmeralda",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Esmeralda-color-theme.json"
+      }
+    ]
+  }
+}
