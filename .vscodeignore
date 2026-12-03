@@ -1,4 +1,14 @@
 .vscode/**
 .vscode-test/**
 .gitignore
-vsc-extension-quickstart.md
+.gitattributes
+.venv/**
+scripts/**
+.github/**
+package-lock.json
+node_modules/**
+RELEASING.md
+CLAUDE.md
+HANDOFF.md
+tsconfig.json
+*.vsix
