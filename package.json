@@ -1,9 +1,28 @@
 {
   "name": "esmeralda",
   "displayName": "Esmeralda",
-  "description": "Esmeralda",
+  "description": "A dark VS Code color theme with a pure black background, emerald green UI and amber text.",
   "version": "0.0.1",
   "publisher": "AlbertoVelandia",
+  "license": "MIT",
+  "icon": "icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/betovelandia/vscode-esmeralda-theme.git"
+  },
+  "keywords": [
+    "theme",
+    "dark theme",
+    "green",
+    "emerald",
+    "amber",
+    "black",
+    "color theme"
+  ],
+  "galleryBanner": {
+    "color": "#000000",
+    "theme": "dark"
+  },
   "engines": {
     "vscode": "^1.90.0"
   },
