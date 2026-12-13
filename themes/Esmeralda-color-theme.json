@@ -223,7 +223,7 @@
 			],
 			"settings": {
 				"fontStyle": "italic",
-				"foreground": "#546E7A"
+				"foreground": "#6B8794"
 			}
 		},
 		{
@@ -242,7 +242,7 @@
 				"string constant.other.placeholder"
 			],
 			"settings": {
-				"foreground": "#ABEBEB"
+				"foreground": "#B2CCD6"
 			}
 		},
 		{
@@ -272,7 +272,7 @@
 				"storage.modifier"
 			],
 			"settings": {
-				"foreground": "#20FF0D"
+				"foreground": "#FFC400"
 			}
 		},
 		{
@@ -326,7 +326,7 @@
 			],
 			"settings": {
 				// "fontStyle": "italic",
-				"foreground": "#ABEBEB"
+				"foreground": "#B2CCD6"
 			}
 		},
 		{
@@ -345,7 +345,7 @@
 				"constant.numeric"
 			],
 			"settings": {
-				"foreground": "#FF0037"
+				"foreground": "#FFA800"
 			}
 		},
 		{
